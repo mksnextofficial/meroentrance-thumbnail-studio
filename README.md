@@ -21,3 +21,7 @@ For repeatability use the same files, inputs, browser and version. Browser font 
 The illustration assets and source inspiration come from the MeroEntrance website repository (`web/assets/img/subjects`, `web/assets/js/course-art.js`, `web/assets/css/school.css`). Preserve the supplied assets and verify usage rights before external distribution. The exported composition is not the original HTML website layout; the website has a 16:9 artwork area plus a separate format band.
 
 Category thumbnails, course covers and icons have distinct roles. The current maker exports school course covers only. The original category card implementation and schema are included as references; remote category thumbnail files have not been identified or bundled.
+
+## Lesson video thumbnails
+
+Open `video-thumbnails/` for a separate draft maker, an actual Nursery ABC pilot frame, and video-specific instructions. See `video-thumbnails/README.md` for source and review limitations.
