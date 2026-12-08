@@ -6,7 +6,7 @@ Give an image-capable agent this repository and this file. It should inspect the
 
 - `style-reference/visual-qa-sheet-1.jpg` through `visual-qa-sheet-4.jpg` are contact sheets containing 24 samples from the earlier Class 1–10 collection. They are style evidence, not full-resolution originals or approved factual references. Look at the relevant landscape or portrait examples; do not reproduce the whole sheet.
 - `../assets/logo/01-full-logo-transparent.png` is the supplied MeroEntrance logo. Use this exact asset without distortion; do not substitute Mero.School branding or accept a model's approximate redraw. Add the logo with an image editor or compositor that preserves the supplied asset after the artwork is generated; leave clear space for it when prompting. Check any tagline separately.
-- `../assets/fonts/` contains fonts; confirm that the chosen font supports the language and shapes Nepali text correctly.
+- `../assets/fonts/` contains Mukta, Plus Jakarta Sans, Baloo 2 and Noto Sans Devanagari. Read the [font guide](../assets/fonts/README.md) for roles and licensing; confirm Nepali shaping in the final export.
 
 The sheets include known errors: sample 2 has ambiguous number blocks; sample 7 repeats the title; sample 9 has questionable grammar examples; sample 14 has incorrect question wording; sample 23 shows incorrect fraction shading. Samples may also use AI-approximated logos. Never copy those details as factual or branding authority. Other samples are not certified correct.
 

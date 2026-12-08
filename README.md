@@ -14,7 +14,7 @@ Open http://localhost:8000/ . On Windows, `py -m http.server 8000` may be used. 
 
 ## Examples and assets
 
-`examples/` contains ready-made sample thumbnails and `examples/README.md` lists their inputs. `assets/subjects/` holds the production JPEG backgrounds; `assets/fonts/` contains local fonts to avoid relying on installed fonts. `assets/subject-prompts-original.json` records historical image-generation prompts; original absolute `source` paths in that file are historical, not portable. New AI-generated images will differ. This project does not include the original generated high-resolution source images.
+`examples/` contains ready-made sample thumbnails and `examples/README.md` lists their inputs. `assets/subjects/` holds the production JPEG backgrounds; `assets/fonts/` contains local fonts to avoid relying on installed fonts. See the [font guide](assets/fonts/README.md) for suggested Nepali and English pairings and licenses. `assets/subject-prompts-original.json` records historical image-generation prompts; original absolute `source` paths in that file are historical, not portable. New AI-generated images will differ. This project does not include the original generated high-resolution source images.
 
 For repeatability use the same files, inputs, browser and version. Browser font rendering can vary across platforms: retain the exported PNG and compare SHA-256 hashes if exact bytes matter. Review Nepali shaping in the actual preview. This maker does not upload or publish anything.
 
