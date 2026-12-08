@@ -1,6 +1,6 @@
 # Class 1–10 lesson thumbnail workflow
 
-This is a practical workflow for making MeroEntrance lesson thumbnails, based on the available production logs and review notes. The earlier thumbnail collection and its original generation prompts were unavailable when this document was written, so this is not a verified reconstruction of its exact recipe. The maker in this repository is a new, frame-based draft; it does not generate AI illustrations.
+This is a practical workflow for making MeroEntrance lesson thumbnails, based on available production logs and review notes. The earlier collection's full-resolution files were unavailable; metadata for 24 contact-sheet previews and six surviving historical prompts were recovered later in `style-reference/sample-index.json`. This is not a verified reconstruction of the complete collection's exact recipe. The maker in this repository is a new, frame-based draft; it does not generate AI illustrations.
 
 ## Prepare each lesson
 
@@ -11,7 +11,7 @@ This is a practical workflow for making MeroEntrance lesson thumbnails, based on
 
 ## Make and save
 
-Start the local server described in the [main README](../README.md), open `/video-thumbnails/`, select the lesson frame, enter the title and label, choose the format and download the PNG. The [video maker instructions](README.md) explain how to extract a frame with FFmpeg. If new AI artwork is desired, create it separately from a lesson-specific brief; add the supplied logo as a separate asset rather than relying on a model to redraw it. The project does not include an AI generation service or the original prompts.
+Start the local server described in the [main README](../README.md), open `/video-thumbnails/`, select the lesson frame, enter the title and label, choose the format and download the PNG. The [video maker instructions](README.md) explain how to extract a frame with FFmpeg. If new AI artwork is desired, create it separately from a lesson-specific brief; add the supplied logo as a separate asset rather than relying on a model to redraw it. The project does not include an AI generation service. The recovered sample prompts are available in `style-reference/sample-index.json`.
 
 Organize exports by class, subject, format and chapter, with a filename corresponding to the video. Preserve the video and finished PNG. The earlier production logs used a video destination and thumbnail path for each entry, recorded generation time and marked outputs unreviewed. A new production manifest can use the same fields, but should also track the source asset, reviewer, review date and approval status. Do not treat a saved file or a log entry as approval.
 

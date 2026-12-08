@@ -1,12 +1,13 @@
 # Agent handoff: generate MeroEntrance lesson thumbnails
 
-Give an image-capable agent this repository and this file. It should inspect the reference sheets and use an available image-generation tool that accepts image references. The older collection's original prompts and full-resolution images were not available when this kit was assembled. These instructions are a new recipe based on actual sampled thumbnails, not the original prompt or a guarantee of identical output.
+Give an image-capable agent this repository and this file. It should inspect the reference sheets and use an available image-generation tool that accepts image references. The older collection's full-resolution images were not available when this kit was assembled. The reference index contains metadata for 24 samples and surviving prompts for six; this handoff is a new recipe, not a guarantee of identical output.
 
 Before selecting a composition, read [DESIGN-VARIETY.md](DESIGN-VARIETY.md) and compare the recent approved images for this series. Apply the content-specific variety and batch-review process; do not replicate a reference's layout or default to the same character.
 
 ## Reference files
 
 - `style-reference/visual-qa-sheet-1.jpg` through `visual-qa-sheet-4.jpg` are contact sheets containing 24 samples from the earlier Class 1–10 collection. They are style evidence, not full-resolution originals or approved factual references. Look at the relevant landscape or portrait examples; do not reproduce the whole sheet.
+- `style-reference/sample-index.json` maps the 24 sheet positions to their lesson metadata, with surviving prompts for six. Read `style-reference/README.md` for provenance and limitations. `style-reference/new-plant-draft-ai-generated.png` is a later draft, not a historical sample or approved brand master.
 - `../assets/logo/01-full-logo-transparent.png` is the supplied MeroEntrance logo. Use this exact asset without distortion; do not substitute Mero.School branding or accept a model's approximate redraw. Add the logo with an image editor or compositor that preserves the supplied asset after the artwork is generated; leave clear space for it when prompting. Check any tagline separately.
 - `../assets/fonts/` contains Mukta, Plus Jakarta Sans, Baloo 2 and Noto Sans Devanagari. Read the [font guide](../assets/fonts/README.md) for roles and licensing; confirm Nepali shaping in the final export.
 
