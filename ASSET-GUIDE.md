@@ -17,3 +17,5 @@ A category groups courses; it has its own `thumbnail_url`. In the checked-in mob
 ## Other preparation images
 
 `assets/images/preparation/` contains the original chapter and preparation artwork together with its prompt text. These are preparation assets, not validated category thumbnails. Prompt generation cannot recreate a particular image exactly; transfer the original files for identical assets.
+
+For a concrete school class-category example, open `examples/category-class-card.html` through the local server. Its layout follows the website's class-card styling in `assets/reference/category/journey.css`; the example is a reference, not the engineering category avatar or a PNG export. The original mapping in the website uses the Math background for Class 2.
