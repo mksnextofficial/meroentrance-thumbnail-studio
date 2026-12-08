@@ -1,0 +1,62 @@
+[
+  {
+    "file": "files/01-full-logo-transparent.png",
+    "source": "web/assets/img/meroentrance-logo.png",
+    "title": "Full horizontal logo",
+    "use": "Website headers, documents and presentations; best on a light background.",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGBA",
+    "sha256": "fa72ba10364bee27e76a621f4ff5ec96d8076b67618d1be80ed8271ff8544d02"
+  },
+  {
+    "file": "files/02-symbol-light-background.png",
+    "source": "web/assets/img/meroentrance-icon.png",
+    "title": "Large symbol on white",
+    "use": "Social profiles and light-background layouts.",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "64a8e6d5a0172fa3347fec02cb4d1332386ecc7dc95f879eafc4e01700f34886"
+  },
+  {
+    "file": "files/03-symbol-transparent.png",
+    "source": "mobile/assets/art/brand_symbol.png",
+    "title": "Transparent symbol",
+    "use": "Small UI marks; original is 192 \u00d7 192, so avoid enlarging for print.",
+    "size": [
+      192,
+      192
+    ],
+    "mode": "RGBA",
+    "sha256": "579e36f7776bdbd904083d0ec6e49a69613c5e24f39239458936c7b76ac46cb8"
+  },
+  {
+    "file": "files/04-badge-dark-background.png",
+    "source": "tv/assets/brand_badge.png",
+    "title": "White and gold badge",
+    "use": "Dark backgrounds and TV branding; original is 256 \u00d7 256.",
+    "size": [
+      256,
+      256
+    ],
+    "mode": "RGBA",
+    "sha256": "1e09a3f5f115dac99bb0aed816ee950649da7c1f98128b024cf810be7aca5499"
+  },
+  {
+    "file": "files/05-app-icon-1024.png",
+    "source": "mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+    "title": "App icon",
+    "use": "Existing 1024 \u00d7 1024 app icon artwork.",
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGB",
+    "sha256": "34310aa6d704714708ec3ad2027ce68fc2267881999b02ab3e01d7db314e6929"
+  }
+]

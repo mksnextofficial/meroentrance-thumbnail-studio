@@ -1,6 +1,6 @@
 # MeroEntrance Thumbnail Studio
 
-A self-contained starting project for MeroEntrance **school course** thumbnails and subject images. It includes nine original production subject backgrounds, local fonts, an original logo file, an editable browser-based 1280×720 thumbnail maker, and sample background images. The visual layout is a new export-friendly adaptation of the website course-cover system, not a pixel-identical copy of the website or an approved design for nursery videos. No AI account or API key is needed.
+A self-contained starting project for MeroEntrance **school course** thumbnails and subject images. It includes separately organized school course, engineering and higher-secondary subject images, preparation artwork, original brand/icon variants, a browser-based school-course thumbnail maker, and examples. See [ASSET-GUIDE.md](ASSET-GUIDE.md) for the distinct category, course and icon sources and their limitations. The visual layout is a new export-friendly adaptation of the website course-cover system, not a pixel-identical copy of the website or an approved design for nursery videos. No AI account or API key is needed.
 
 ## Run on any computer
 
@@ -19,3 +19,5 @@ Open http://localhost:8000/ . On Windows, `py -m http.server 8000` may be used. 
 For repeatability use the same files, inputs, browser and version. Browser font rendering can vary across platforms: retain the exported PNG and compare SHA-256 hashes if exact bytes matter. Review Nepali shaping in the actual preview. This maker does not upload or publish anything.
 
 The illustration assets and source inspiration come from the MeroEntrance website repository (`web/assets/img/subjects`, `web/assets/js/course-art.js`, `web/assets/css/school.css`). Preserve the supplied assets and verify usage rights before external distribution. The exported composition is not the original HTML website layout; the website has a 16:9 artwork area plus a separate format band.
+
+Category thumbnails, course covers and icons have distinct roles. The current maker exports school course covers only. The original category card implementation and schema are included as references; remote category thumbnail files have not been identified or bundled.
