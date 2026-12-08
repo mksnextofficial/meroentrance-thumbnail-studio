@@ -1,0 +1,23 @@
+[
+  {
+    "file": "math-class9-full.png",
+    "subject": "math",
+    "grade": "CLASS 9",
+    "title": "Mathematics",
+    "format": "full"
+  },
+  {
+    "file": "science-class8-english.png",
+    "subject": "science",
+    "grade": "CLASS 8",
+    "title": "Science and Technology",
+    "format": "en"
+  },
+  {
+    "subject": "nepali",
+    "grade": "CLASS 7",
+    "title": "नेपाली व्याकरण",
+    "format": "ne",
+    "note": "Suggested inputs; no exported sample yet."
+  }
+]
