@@ -2,6 +2,8 @@
 
 Give an image-capable agent this repository and this file. It should inspect the reference sheets and use an available image-generation tool that accepts image references. The older collection's original prompts and full-resolution images were not available when this kit was assembled. These instructions are a new recipe based on actual sampled thumbnails, not the original prompt or a guarantee of identical output.
 
+Before selecting a composition, read [DESIGN-VARIETY.md](DESIGN-VARIETY.md) and compare the recent approved images for this series. Apply the content-specific variety and batch-review process; do not replicate a reference's layout or default to the same character.
+
 ## Reference files
 
 - `style-reference/visual-qa-sheet-1.jpg` through `visual-qa-sheet-4.jpg` are contact sheets containing 24 samples from the earlier Class 1–10 collection. They are style evidence, not full-resolution originals or approved factual references. Look at the relevant landscape or portrait examples; do not reproduce the whole sheet.
@@ -26,6 +28,8 @@ Use the attached reference sheet for visual character only: rich navy blue, brig
 white and selective sky blue; high-contrast large headline; rounded class/subject labels;
 curved shapes and a clear hierarchy; a vivid subject-specific illustration. Choose a fresh
 composition appropriate to this specific lesson, not a collage or a duplicate template.
+Direction: [specific visual approach]; focal idea: [verified topic-specific visual].
+Avoid repeating these recent layouts, poses, objects and color balances: [observed items].
 Headline, verbatim: "[short verified headline]". Other text, verbatim: "[class and subject]".
 Leave a clean white area for the original MeroEntrance logo to be added after generation;
 do not draw a logo or invent extra text, numbers, equations or diagrams. Keep all text and

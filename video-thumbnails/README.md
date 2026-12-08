@@ -4,6 +4,8 @@ For the class-wise production and review process, see [Class 1–10 lesson thumb
 
 For an AI agent, use the [image-generation handoff](AGENT-IMAGEGEN-HANDOFF.md), which includes actual historical contact-sheet references, a reusable prompt and logo instructions.
 
+For topic-specific creative directions and avoiding repetitive batches, see [design variety](DESIGN-VARIETY.md).
+
 This section is separate from course covers, category cards and icons. It makes draft thumbnails from a still image or frame of the actual lesson. It does not extract a frame from video automatically or create AI artwork.
 
 Run the local server as described in the root README; open `/video-thumbnails/`. Select a PNG, JPEG or WebP frame; choose landscape 1280×720 or portrait 720×1280; add a short lesson label and title; download the PNG. Everything stays local. For a video frame, an installed FFmpeg can extract one, for example:
